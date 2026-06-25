@@ -1,0 +1,7 @@
+# data.yaml 內容範例
+path: C:/Users/leesh/Downloads/s1123143/datasets  # 這是絕對路徑，比較保險
+train: train/images
+val: valid/images
+
+nc: 1
+names: ['student']
